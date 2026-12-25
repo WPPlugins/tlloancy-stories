@@ -1,0 +1,18 @@
+.tlst-slide__url {
+	margin-bottom: 16px;
+}
+
+.tlst-slide__url .block-editor-url-input,
+.tlst-slide__url .block-editor-url-input input[type="text"] {
+	width: 100%;
+	min-width: 0;
+	max-width: 100%;
+}
+
+.tlst-slide__poster-control .components-button + .components-button {
+	margin-left: 8px;
+}
+
+.tlst-expiry__picker {
+	margin-top: 16px;
+}

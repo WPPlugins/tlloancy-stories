@@ -1,0 +1,63 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "tlloancy-stories/slide",
+  "title": "Story slide",
+  "category": "media",
+  "icon": "format-image",
+  "description": "One screen of a story: an image, a video or a short text, with an optional button.",
+  "keywords": [ "story", "slide" ],
+  "textdomain": "tlloancy-stories",
+  "editorStyle": "tlst-slide-editor",
+  "supports": {
+    "html": false,
+    "reusable": false,
+    "color": {
+      "background": true,
+      "text": true,
+      "gradients": false,
+      "link": false
+    }
+  },
+  "attributes": {
+    "mediaId": {
+      "type": "number",
+      "default": 0
+    },
+    "mediaType": {
+      "type": "string",
+      "default": ""
+    },
+    "posterId": {
+      "type": "number",
+      "default": 0
+    },
+    "focalPoint": {
+      "type": "object"
+    },
+    "textOnly": {
+      "type": "boolean",
+      "default": false
+    },
+    "caption": {
+      "type": "string",
+      "default": ""
+    },
+    "duration": {
+      "type": "number",
+      "default": 5
+    },
+    "ctaLabel": {
+      "type": "string",
+      "default": ""
+    },
+    "ctaUrl": {
+      "type": "string",
+      "default": ""
+    },
+    "ctaNewTab": {
+      "type": "boolean",
+      "default": false
+    }
+  }
+}

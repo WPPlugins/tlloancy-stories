@@ -1,0 +1,454 @@
+# Copyright (C) 2026 tlloancy
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: tlloancy Stories 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/tlloancy-stories\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-18T21:29:29.783Z\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"X-Domain: tlloancy-stories\n"
+
+#: assets/story-panel.js:60 includes/class-tlst-admin.php:63
+msgid "Never"
+msgstr ""
+
+#: assets/story-panel.js:61
+msgid "24 hours after publishing"
+msgstr ""
+
+#: assets/story-panel.js:62
+msgid "48 hours after publishing"
+msgstr ""
+
+#: assets/story-panel.js:63
+msgid "7 days after publishing"
+msgstr ""
+
+#: assets/story-panel.js:64
+msgid "On a date"
+msgstr ""
+
+#. translators: %d: number of hours.
+#: assets/story-panel.js:69
+#, php-format
+msgid "%d hours after publishing"
+msgstr ""
+
+#: assets/story-panel.js:102
+msgid "Remove from the site"
+msgstr ""
+
+#: assets/story-panel.js:133
+msgid "This story has ended. It no longer appears on the site."
+msgstr ""
+
+#. translators: %s: date and time.
+#: assets/story-panel.js:142
+#, php-format
+msgid "Leaves the site on %s."
+msgstr ""
+
+#. translators: %s: date and time.
+#: assets/story-panel.js:147
+msgid "The countdown starts when the story is published."
+msgstr ""
+
+#: assets/story-panel.js:153
+msgid "Expiry"
+msgstr ""
+
+#: blocks/slide/block.json
+msgctxt "block title"
+msgid "Story slide"
+msgstr ""
+
+#: blocks/slide/block.json
+msgctxt "block description"
+msgid "One screen of a story: an image, a video or a short text, with an optional button."
+msgstr ""
+
+#: blocks/slide/block.json blocks/story-bar/block.json
+msgctxt "block keyword"
+msgid "story"
+msgstr ""
+
+#: blocks/slide/block.json
+msgctxt "block keyword"
+msgid "slide"
+msgstr ""
+
+#. translators: %d: slide number.
+#: blocks/slide/edit.js:80
+#, php-format
+msgid "Slide %d"
+msgstr ""
+
+#: blocks/slide/edit.js:130
+msgid "Upload or pick images and videos. Each file becomes its own slide."
+msgstr ""
+
+#: blocks/slide/edit.js:145
+msgid "Text only"
+msgstr ""
+
+#: blocks/slide/edit.js:181
+msgid "Replace"
+msgstr ""
+
+#: blocks/slide/edit.js:181
+msgid "Add media"
+msgstr ""
+
+#: blocks/slide/edit.js:183
+msgid "Remove media"
+msgstr ""
+
+#: blocks/slide/edit.js:183
+msgid "Start over"
+msgstr ""
+
+#: blocks/slide/edit.js:188
+msgid "Slide"
+msgstr ""
+
+#: blocks/slide/edit.js:190
+msgid "Videos play to the end, up to 60 seconds."
+msgstr ""
+
+#: blocks/slide/edit.js:194
+msgid "Display time (seconds)"
+msgstr ""
+
+#: blocks/slide/edit.js:205
+msgid "Focus point"
+msgstr ""
+
+#: blocks/slide/edit.js:206
+msgid "Stays visible when the image is cropped to the 9:16 screen."
+msgstr ""
+
+#: blocks/slide/edit.js:228
+msgid "Cover image"
+msgstr ""
+
+#: blocks/slide/edit.js:229
+msgid "Shown while the video loads."
+msgstr ""
+
+#: blocks/slide/edit.js:233
+msgid "Replace cover image"
+msgstr ""
+
+#: blocks/slide/edit.js:233
+msgid "Choose cover image"
+msgstr ""
+
+#: blocks/slide/edit.js:245
+msgid "Remove"
+msgstr ""
+
+#: blocks/slide/edit.js:257
+msgid "Button"
+msgstr ""
+
+#: blocks/slide/edit.js:261
+msgid "Button text"
+msgstr ""
+
+#: blocks/slide/edit.js:262
+msgid "See the menu"
+msgstr ""
+
+#: blocks/slide/edit.js:272
+msgid "Link"
+msgstr ""
+
+#: blocks/slide/edit.js:281
+msgid "Open in a new tab"
+msgstr ""
+
+#: blocks/slide/edit.js:288
+msgid "The button appears once it has both a text and a link."
+msgstr ""
+
+#: blocks/slide/edit.js:308
+msgid "Write the text of this slide"
+msgstr ""
+
+#: blocks/slide/edit.js:308
+msgid "Short text (optional)"
+msgstr ""
+
+#: blocks/slide/edit.js:309
+msgid "Slide text"
+msgstr ""
+
+#: blocks/story-bar/block.json
+msgctxt "block title"
+msgid "Story bar"
+msgstr ""
+
+#: blocks/story-bar/block.json
+msgctxt "block description"
+msgid "Story bubbles or cards that open a full-screen viewer."
+msgstr ""
+
+#: blocks/story-bar/block.json
+msgctxt "block keyword"
+msgid "stories"
+msgstr ""
+
+#: blocks/story-bar/block.json
+msgctxt "block keyword"
+msgid "highlights"
+msgstr ""
+
+#: blocks/story-bar/block.json
+msgctxt "block keyword"
+msgid "bubbles"
+msgstr ""
+
+#: blocks/story-bar/block.json
+msgctxt "block keyword"
+msgid "à la une"
+msgstr ""
+
+#: blocks/story-bar/edit.js:30
+msgid "Story bar"
+msgstr ""
+
+#: blocks/story-bar/edit.js:31
+msgid "No story to show yet. Publish a story with at least one slide, or pick another group."
+msgstr ""
+
+#: blocks/story-bar/edit.js:33 includes/class-tlst-post-type.php:42 includes/class-tlst-post-type.php:43
+msgid "Add story"
+msgstr ""
+
+#: blocks/story-bar/edit.js:45 includes/class-tlst-post-type.php:49
+msgid "All stories"
+msgstr ""
+
+#: blocks/story-bar/edit.js:53 includes/class-tlst-admin.php:81 includes/class-tlst-post-type.php:39 includes/class-tlst-post-type.php:41
+msgid "Stories"
+msgstr ""
+
+#: blocks/story-bar/edit.js:57
+msgid "Group"
+msgstr ""
+
+#: blocks/story-bar/edit.js:58
+msgid "Groups let each page show its own stories. Manage them under Stories → Groups."
+msgstr ""
+
+#: blocks/story-bar/edit.js:68
+msgid "Maximum number of stories"
+msgstr ""
+
+#: blocks/story-bar/edit.js:80
+msgid "Appearance"
+msgstr ""
+
+#: blocks/story-bar/edit.js:84
+msgid "Style"
+msgstr ""
+
+#: blocks/story-bar/edit.js:87
+msgid "Round bubbles"
+msgstr ""
+
+#: blocks/story-bar/edit.js:88
+msgid "Portrait cards"
+msgstr ""
+
+#: blocks/story-bar/edit.js:97
+msgid "Card size"
+msgstr ""
+
+#: blocks/story-bar/edit.js:97
+msgid "Bubble size"
+msgstr ""
+
+#: blocks/story-bar/edit.js:107
+msgid "Show titles"
+msgstr ""
+
+#: blocks/story-bar/edit.js:116
+msgid "Ring"
+msgstr ""
+
+#: blocks/story-bar/edit.js:120
+msgid "Ring around unseen stories"
+msgstr ""
+
+#: includes/class-tlst-admin.php:30
+msgid "Slides"
+msgstr ""
+
+#: includes/class-tlst-admin.php:31
+msgid "Leaves the site"
+msgstr ""
+
+#. translators: %s: duration such as "1 day".
+#: includes/class-tlst-admin.php:58
+#, php-format
+msgid "%s after publishing"
+msgstr ""
+
+#: includes/class-tlst-admin.php:69
+msgid "Ended"
+msgstr ""
+
+#: includes/class-tlst-blocks.php:239
+msgid "Close"
+msgstr ""
+
+#: includes/class-tlst-blocks.php:240
+msgid "Pause"
+msgstr ""
+
+#: includes/class-tlst-blocks.php:241
+msgid "Play"
+msgstr ""
+
+#: includes/class-tlst-blocks.php:242
+msgid "Mute"
+msgstr ""
+
+#: includes/class-tlst-blocks.php:243
+msgid "Unmute"
+msgstr ""
+
+#: includes/class-tlst-blocks.php:244
+msgid "Share"
+msgstr ""
+
+#: includes/class-tlst-blocks.php:245
+msgid "Link copied"
+msgstr ""
+
+#: includes/class-tlst-blocks.php:246
+msgid "Previous"
+msgstr ""
+
+#: includes/class-tlst-blocks.php:247
+msgid "Next"
+msgstr ""
+
+#. translators: 1: slide number, 2: number of slides.
+#: includes/class-tlst-blocks.php:249
+#, php-format
+msgid "Slide %1$s of %2$s"
+msgstr ""
+
+#: includes/class-tlst-post-type.php:40
+msgid "Story"
+msgstr ""
+
+#: includes/class-tlst-post-type.php:44
+msgid "Edit story"
+msgstr ""
+
+#: includes/class-tlst-post-type.php:45
+msgid "New story"
+msgstr ""
+
+#: includes/class-tlst-post-type.php:46
+msgid "Search stories"
+msgstr ""
+
+#: includes/class-tlst-post-type.php:47
+msgid "No stories yet."
+msgstr ""
+
+#: includes/class-tlst-post-type.php:48
+msgid "No stories in the trash."
+msgstr ""
+
+#: includes/class-tlst-post-type.php:50
+msgid "Bubble image"
+msgstr ""
+
+#: includes/class-tlst-post-type.php:51
+msgid "Set bubble image"
+msgstr ""
+
+#: includes/class-tlst-post-type.php:52
+msgid "Remove bubble image"
+msgstr ""
+
+#: includes/class-tlst-post-type.php:53
+msgid "Use as bubble image"
+msgstr ""
+
+#: includes/class-tlst-post-type.php:54
+msgid "Story published."
+msgstr ""
+
+#: includes/class-tlst-post-type.php:55
+msgid "Story scheduled."
+msgstr ""
+
+#: includes/class-tlst-post-type.php:56
+msgid "Story updated."
+msgstr ""
+
+#: includes/class-tlst-post-type.php:57
+msgid "Story reverted to draft."
+msgstr ""
+
+#: includes/class-tlst-post-type.php:82
+msgid "Story groups"
+msgstr ""
+
+#: includes/class-tlst-post-type.php:83
+msgid "Story group"
+msgstr ""
+
+#: includes/class-tlst-post-type.php:84
+msgid "Groups"
+msgstr ""
+
+#: includes/class-tlst-post-type.php:85
+msgid "All groups"
+msgstr ""
+
+#: includes/class-tlst-post-type.php:86
+msgid "Edit group"
+msgstr ""
+
+#: includes/class-tlst-post-type.php:87
+msgid "Add group"
+msgstr ""
+
+#: includes/class-tlst-post-type.php:88
+msgid "New group name"
+msgstr ""
+
+#: includes/class-tlst-post-type.php:89
+msgid "Search groups"
+msgstr ""
+
+#: includes/class-tlst-post-type.php:90
+msgid "No groups yet."
+msgstr ""
+
+#. Plugin Name of the plugin
+#: tlloancy-stories.php
+msgid "tlloancy Stories"
+msgstr ""
+
+#. Description of the plugin
+#: tlloancy-stories.php
+msgid "Story bubbles and cards hosted on your own site. Build each story from slide blocks and play it in a lightweight full-screen viewer."
+msgstr ""
+
+#. Author of the plugin
+#: tlloancy-stories.php
+msgid "tlloancy"
+msgstr ""

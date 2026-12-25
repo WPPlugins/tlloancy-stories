@@ -1,0 +1,57 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "tlloancy-stories/story-bar",
+  "title": "Story bar",
+  "category": "media",
+  "icon": "format-gallery",
+  "description": "Story bubbles or cards that open a full-screen viewer.",
+  "keywords": [ "stories", "story", "highlights", "bubbles", "à la une" ],
+  "textdomain": "tlloancy-stories",
+  "editorScript": "tlst-story-bar-editor",
+  "editorStyle": "tlst-story-bar-editor",
+  "style": "tlst-story-bar",
+  "viewScript": "tlst-viewer",
+  "render": "file:./render.php",
+  "supports": {
+    "html": false,
+    "anchor": true,
+    "align": [ "wide", "full" ],
+    "spacing": {
+      "margin": true,
+      "padding": true
+    }
+  },
+  "attributes": {
+    "group": {
+      "type": "string",
+      "default": ""
+    },
+    "layout": {
+      "type": "string",
+      "enum": [ "circles", "cards" ],
+      "default": "circles"
+    },
+    "size": {
+      "type": "number",
+      "default": 72
+    },
+    "limit": {
+      "type": "number",
+      "default": 12
+    },
+    "showTitle": {
+      "type": "boolean",
+      "default": true
+    },
+    "justify": {
+      "type": "string",
+      "enum": [ "left", "center" ],
+      "default": "left"
+    },
+    "ringColor": {
+      "type": "string",
+      "default": ""
+    }
+  }
+}
